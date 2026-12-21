@@ -1953,8 +1953,9 @@
 						<p class="hawk-card-tagline" data-i18n="products.jobhawk.tagline">A steadier way through the job search.</p>
 						<p class="hawk-card-description" data-i18n="products.jobhawk.description">An AI-powered career coach to help people improve their CVs, write applications and navigate the search for their next opportunity.</p>
 						<p class="hawk-product-problem"><strong data-i18n="products.problemLabel">The problem:</strong> <span data-i18n="products.jobhawk.problem">Finding work can be confusing, lonely and hard to know how to approach.</span></p>
-						<a class="hawk-product-preview" href="https://www.hawklabsnordic.se/jobhawk" rel="noopener noreferrer" aria-label="Visit JobHawk" data-i18n-aria-label="products.jobhawk.linkLabel">
+						<a class="hawk-product-preview" href="https://www.hawklabsnordic.se/jobhawk" rel="noopener noreferrer" aria-label="Visit JobHawk" data-i18n-aria-label="products.jobhawk.linkLabel" data-product-preview>
 							<img class="hawk-app-screenshot" src="/wp-content/themes/twentytwentyfive/assets/images/jobhawk-ui.png" alt="JobHawk job-search interface" data-i18n-alt="products.jobhawk.imageAlt">
+							<video class="hawk-preview-video" data-src="/wp-content/uploads/2026/10/jobhawk_full.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
 						</a>
 					</article>
 
@@ -1980,8 +1981,9 @@
 						<p class="hawk-card-tagline" data-i18n="products.badgehawk.tagline">Make your team identity unmistakably yours.</p>
 						<p class="hawk-card-description" data-i18n="products.badgehawk.description">A creative toolkit for generating professional AI-made emblems, logos and gaming identities for teams and communities.</p>
 						<p class="hawk-product-problem"><strong data-i18n="products.problemLabel">The problem:</strong> <span data-i18n="products.badgehawk.problem">Small teams deserve identity design that feels as considered as the people behind it.</span></p>
-						<a class="hawk-badge-preview hawk-product-preview" href="https://badgehawk.se" target="_blank" rel="noopener noreferrer" aria-label="Visit BadgeHawk" data-i18n-aria-label="products.badgehawk.linkLabel">
+						<a class="hawk-badge-preview hawk-product-preview" href="https://badgehawk.se" target="_blank" rel="noopener noreferrer" aria-label="Visit BadgeHawk" data-i18n-aria-label="products.badgehawk.linkLabel" data-product-preview>
 							<img src="/wp-content/themes/twentytwentyfive/assets/images/badgehawk-preview.png" alt="BadgeHawk emblem design preview" data-i18n-alt="products.badgehawk.imageAlt">
+							<video class="hawk-preview-video" data-src="/wp-content/uploads/2026/10/badgehawk_full.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
 						</a>
 					</article>
 
@@ -2338,6 +2340,7 @@
 
 			productPreviews.forEach(function (preview) {
 				const video = preview.querySelector('.hawk-preview-video');
+				const isLink = preview.tagName === 'A';
 				let playbackRequested = false;
 
 				function playPreview() {
@@ -2349,7 +2352,9 @@
 					video.src = video.dataset.src;
 					video.preload = 'metadata';
 					video.load();
-					preview.setAttribute('aria-pressed', 'true');
+					if (!isLink) {
+						preview.setAttribute('aria-pressed', 'true');
+					}
 					video.play().then(function () {
 						if (playbackRequested) {
 							preview.classList.add('is-playing');
@@ -2359,7 +2364,9 @@
 					}).catch(function (error) {
 						if (playbackRequested) {
 							playbackRequested = false;
-							preview.setAttribute('aria-pressed', 'false');
+							if (!isLink) {
+								preview.setAttribute('aria-pressed', 'false');
+							}
 							preview.classList.remove('is-playing');
 							video.removeAttribute('src');
 							video.load();
@@ -2372,7 +2379,9 @@
 
 				function stopPreview() {
 					playbackRequested = false;
-					preview.setAttribute('aria-pressed', 'false');
+					if (!isLink) {
+						preview.setAttribute('aria-pressed', 'false');
+					}
 					preview.classList.remove('is-playing');
 					video.pause();
 					if (video.readyState > 0) {
@@ -2405,6 +2414,10 @@
 						playPreview();
 					}
 				});
+
+				if (isLink) {
+					return;
+				}
 
 				preview.addEventListener('keydown', function (event) {
 					if (event.key === 'Enter' || event.key === ' ') {
