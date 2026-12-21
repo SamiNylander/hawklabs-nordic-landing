@@ -48,7 +48,7 @@
 		"problemLabel": "Problemet:",
 		"jobhawk": {
 			"name": "JobHawk",
-			"status": "Lanseras",
+			"status": "Active",
 			"linkLabel": "Besök JobHawk",
 			"tagline": "En tryggare väg genom jobbsökandet.",
 			"description": "En AI-driven karriärcoach som hjälper människor att förbättra sitt CV, skriva ansökningar och hitta vägen till nästa möjlighet.",
@@ -69,7 +69,8 @@
 		"badgehawk": {
 			"name": "BadgeHawk",
 			"status": "Beta",
-			"linkLabel": "Få uppdateringar om BadgeHawk",
+			"linkLabel": "Besök BadgeHawk",
+			"status": "Active",
 			"tagline": "Ge teamet en identitet som känns helt er egen.",
 			"description": "Ett kreativt verktyg för att skapa professionella AI-genererade emblem, logotyper och spelidentiteter för team och gemenskaper.",
 			"problem": "Små team förtjänar en genomarbetad visuell identitet som speglar människorna bakom den.",

@@ -48,7 +48,7 @@
 		"problemLabel": "The problem:",
 		"jobhawk": {
 			"name": "JobHawk",
-			"status": "Launching",
+			"status": "Active",
 			"linkLabel": "Visit JobHawk",
 			"tagline": "A steadier way through the job search.",
 			"description": "An AI-powered career coach to help people improve their CVs, write applications and navigate the search for their next opportunity.",
@@ -69,7 +69,8 @@
 		"badgehawk": {
 			"name": "BadgeHawk",
 			"status": "Beta",
-			"linkLabel": "Get updates about BadgeHawk",
+			"linkLabel": "Visit BadgeHawk",
+			"status": "Active",
 			"tagline": "Make your team identity unmistakably yours.",
 			"description": "A creative toolkit for generating professional AI-made emblems, logos and gaming identities for teams and communities.",
 			"problem": "Small teams deserve identity design that feels as considered as the people behind it.",
