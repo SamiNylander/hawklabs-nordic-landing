@@ -68,11 +68,10 @@
 		},
 		"badgehawk": {
 			"name": "BadgeHawk",
-			"status": "Beta",
 			"linkLabel": "Besök BadgeHawk",
 			"status": "Active",
 			"tagline": "Ge teamet en identitet som känns helt er egen.",
-			"description": "Ett kreativt verktyg för att skapa professionella AI-genererade emblem, logotyper och spelidentiteter för team och gemenskaper.",
+			"description": "Proffsiga crests, kits och matchday-banners för gaminglag, guilds och klubbar. Smidda på under en minut. Your club. Your clan. Your crest.",
 			"problem": "Små team förtjänar en genomarbetad visuell identitet som speglar människorna bakom den.",
 			"preview": "Spela upp produktvisning för BadgeHawk",
 			"imageAlt": "Förhandsvisning av emblem skapat i BadgeHawk"

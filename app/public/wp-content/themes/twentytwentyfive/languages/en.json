@@ -68,11 +68,10 @@
 		},
 		"badgehawk": {
 			"name": "BadgeHawk",
-			"status": "Beta",
 			"linkLabel": "Visit BadgeHawk",
 			"status": "Active",
 			"tagline": "Make your team identity unmistakably yours.",
-			"description": "A creative toolkit for generating professional AI-made emblems, logos and gaming identities for teams and communities.",
+			"description": "Pro-level crests, kits, and matchday banners for gaming teams, guilds, and clubs. Forged in under a minute. Your club. Your clan. Your crest.",
 			"problem": "Small teams deserve identity design that feels as considered as the people behind it.",
 			"preview": "Play BadgeHawk product preview",
 			"imageAlt": "BadgeHawk emblem design preview"
