@@ -86,6 +86,13 @@
 			"preview": "Spela upp produktvisning för MyFluffy",
 			"imageAlt": "Koncept för MyFluffys hälsoöversikt för husdjur"
 		}
+		"pickhawk": {
+			"name": "PickHawk",
+			"status": "Active",
+			"linkLabel": "Besök PickHawk",
+			"tagline": "Svårt att välja? Låt alternativen göra upp.",
+			"description": "Sätt upp en snabb turnering, välj din favorit i varje duell och kora en vinnare. Själv eller tillsammans med vänner på varsin mobil."
+		}
 	},
 	"values": {
 		"eyebrow": "Några principer vi återkommer till",

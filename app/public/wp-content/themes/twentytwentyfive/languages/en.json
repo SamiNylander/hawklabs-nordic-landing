@@ -86,6 +86,13 @@
 			"preview": "Play MyFluffy product preview",
 			"imageAlt": "MyFluffy pet health dashboard concept"
 		}
+		"pickhawk": {
+			"name": "PickHawk",
+			"status": "Active",
+			"linkLabel": "Visit PickHawk",
+			"tagline": "Can't decide? Let the options battle it out.",
+			"description": "Set up a quick tournament, pick your favorite in each matchup, and crown a winner. Play solo or with friends on separate phones."
+		}
 	},
 	"values": {
 		"eyebrow": "A few things we come back to",
